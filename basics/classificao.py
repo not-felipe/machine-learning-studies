@@ -1,7 +1,6 @@
 # %%
 from aux import carregar_dados_excel
 import matplotlib.pyplot as plt
-import numpy as np
 
 # %%
 
